@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @SunLukeP
-- I am a Computer Science Student in HKUST
+- I am a Instructional Assistant in HKUST
 - 👀 I’m interested in playing video games and watching videos on YouTube
-- 📫 How to reach me: lspoonab@connect.ust.hk
+- 📫 How to reach me: plspoon@ust.hk
 - LinkedIn: www.linkedin.com/in/sunlukep
 - ⚡ Fun fact: This guy is not so fun
 - I love mushroom, mushroom is yummy!
