@@ -2,7 +2,7 @@
 - I am a Instructional Assistant in HKUST
 - 👀 I’m interested in playing video games and watching videos on YouTube
 - 📫 How to reach me: plspoon@ust.hk
-- LinkedIn: www.linkedin.com/in/sunlukep
+- LinkedIn: www.linkedin.com/in/plspoon
 - ⚡ Fun fact: This guy is not so fun
 - I love mushroom, mushroom is yummy!
 
